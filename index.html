@@ -81,11 +81,12 @@ h2.sec{font-weight:900;font-size:clamp(22px,3.4vw,36px);line-height:1.08;text-tr
 .months div{padding:0 0 12px 10px;border-left:1px solid var(--line)}
 .months div:first-child{border-left:0;padding-left:0}
 .months .hl{color:var(--cyan)}
-.row{display:grid;grid-template-columns:220px 1fr;align-items:center;min-height:52px;border-top:1px solid var(--line)}
-.row .lbl{font-size:12.5px;line-height:1.35;padding-right:16px;font-weight:500}
+.row{display:grid;grid-template-columns:220px 1fr;align-items:stretch;min-height:52px;border-top:1px solid var(--line)}
+.row .lbl{align-self:center;padding-block:6px;font-size:12.5px;line-height:1.35;padding-right:16px;font-weight:500}
 .row .lbl small{display:block;font-weight:300;color:var(--muted);font-size:11px;margin-top:2px}
-.track{position:relative;height:52px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/7 - 1px),var(--line) calc(100%/7 - 1px) calc(100%/7))}
-.bar{position:absolute;top:16px;height:20px;border-radius:2px;background:linear-gradient(90deg,var(--blue),#5B8BFF);display:flex;align-items:center;padding:0 10px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;overflow:hidden;color:#fff}
+.track{position:relative;min-height:52px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/7 - 1px),var(--line) calc(100%/7 - 1px) calc(100%/7))}
+.bar{position:absolute;top:50%;margin-top:-10px;height:20px;border-radius:2px;background:linear-gradient(90deg,var(--blue),#5B8BFF);display:flex;align-items:center;padding:0 10px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;overflow:hidden;color:#fff}
+.bar.wrap{margin-top:-19px;height:38px;white-space:normal;line-height:1.2;padding:0 8px;font-size:9.5px;letter-spacing:.04em}
 .bar.hot{background:linear-gradient(90deg,var(--cyan),#8CF1FF);color:var(--night)}
 .bar.soft{background:transparent;border:1px solid var(--blue);color:var(--text)}
 .forum-line{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--cyan);pointer-events:none}
@@ -261,7 +262,7 @@ ul.sub li::before{content:"–";position:absolute;left:0;color:var(--muted)}
         <div class="row"><div class="lbl">02 · Специальный проект в&nbsp;СМИ</div><div class="track"><div class="bar" style="left:0;width:calc(600%/7)">Специальный проект в СМИ</div></div></div>
         <div class="row"><div class="lbl">03 · Представленность на НРФ<small>дни проведения форума</small></div><div class="track"><div class="bar hot" style="left:calc(500%/7 + 4px);width:calc(100%/7 - 8px)">Форум</div></div></div>
         <div class="row"><div class="lbl">04 · Сопровождение после<small>релизы, рассылки, онлайн-журнал</small></div><div class="track"><div class="bar soft" style="left:calc(520%/7);width:calc(120%/7)">Пост-кампания</div></div></div>
-        <div class="row"><div class="lbl">05 · Премия «Топ-менеджеры НПБК»<small>заявка и церемония</small></div><div class="track"><div class="bar soft" style="left:0;width:calc(500%/7 - 4px)">Заполнение заявки</div><div class="bar hot" style="left:calc(500%/7 + 4px);width:calc(100%/7 - 8px)">Церемония</div></div></div>
+        <div class="row"><div class="lbl">05 · Премия «Топ-менеджеры НПБК»<small>заявка, гала-ужин и церемония награждения</small></div><div class="track"><div class="bar soft" style="left:0;width:calc(500%/7 - 4px)">Заполнение заявки</div><div class="bar hot wrap" style="left:calc(500%/7 + 4px);width:calc(100%/7 - 8px)">Гала-ужин и&nbsp;церемония</div></div></div>
       </div>
     </div>
     <div class="legend">
@@ -389,7 +390,7 @@ ul.sub li::before{content:"–";position:absolute;left:0;color:var(--muted)}
       <p class="intro">Завершающее вечернее торжественное событие НРФ&nbsp;2027</p>
       <ul class="pts">
         <li><span class="kv">Заполнение заявки:</span> лето — осень 2027&nbsp;г.</li>
-        <li><span class="kv">Церемония награждения:</span> ноябрь 2027&nbsp;г.</li>
+        <li><span class="kv">Торжественный гала-ужин и&nbsp;Церемония награждения премии <span style="white-space:nowrap">«Топ-менеджеры</span> НПБК»:</span> ноябрь 2027&nbsp;г.</li>
         <li>Выдвижение номинанта на&nbsp;получение награды «Топ-менеджеры НПБК» 2027</li>
       </ul>
     </div>
